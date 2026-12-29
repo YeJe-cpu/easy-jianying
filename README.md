@@ -167,7 +167,7 @@ jyr build examples/showcase.plan.json --out /tmp/jyr-demo --publish --name "我�
 - [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft)（Gary Guan）——剪映草稿格式研究的开路者。
 - [capcut-cli](https://github.com/renezander030/capcut-cli)——公开记录了新版剪映接受普通 JSON 草稿的行为。
 - Dan Ellis 的动态规划节拍跟踪；[faster-whisper](https://github.com/SYSTRAN/faster-whisper)。
-- 也谢谢逸晨（mcncarl）的 jianying-headless：我们最早是在本机使用并适配它，把它跑通在英特尔 Mac 上，从中学到了很多。它下架后，我们依据自己的实践从头重写了这一版，本仓库不包含它的代码或数据。
+- 也谢谢逸尘（mcncarl）的 jianying-headless：我们最早是在本机使用并适配它，把它跑通在英特尔 Mac 上，从中学到了很多。它下架后，我们依据自己的实践从头重写了这一版，本仓库不包含它的代码或数据。
 
 ## 写在最后
 
